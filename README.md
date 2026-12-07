@@ -4,7 +4,7 @@ The website for **Bay Yard**, Hlib Luppol's residential irrigation business in t
 inspection and repair, installation and new zones, controllers and smart irrigation, sprinklers
 and drip.
 
-Live at **https://hlib.luppol.com**, served by GitHub Pages from this repository.
+Live at **https://bayyardsj.com**, served by GitHub Pages from this repository.
 
 ## Running it locally
 
@@ -27,7 +27,7 @@ paths (`/styles.css`, `/assets/...`) will not resolve — use a server.
 | `styles.css` | Design tokens and layout. The only stylesheet. |
 | `estimate-form.js` | The only script. Form validation, the honeypot and the timing check — nothing else. |
 | `assets/` | The crest, the favicon mark, and `work/` — confirmed-real job photographs only. |
-| `CNAME` | `hlib.luppol.com`. This is what gives the project repo its own hostname. |
+| `CNAME` | `bayyardsj.com`. This is what gives the project repo its own hostname. |
 | `.nojekyll` | Stops GitHub Pages running Jekyll over the files. |
 
 ## Things that will bite you

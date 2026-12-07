@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /thanks.html
 
-Sitemap: https://hlib.luppol.com/sitemap.xml
+Sitemap: https://bayyardsj.com/sitemap.xml

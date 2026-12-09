@@ -7,7 +7,7 @@
     email: 'Add an email address, so we can send the estimate.',
     city: 'Tell us the city, so we know whether it is in range.',
     service: 'Pick the closest option — "Not sure yet" is fine.',
-    details: 'Describe what the system is doing, even in one line.'
+    details: 'Describe what needs doing, even in one line.'
   };
 
   function elapsedSeconds(form) {

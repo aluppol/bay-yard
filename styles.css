@@ -409,7 +409,7 @@ section > .wrap > h2 {
   color: var(--fg-muted);
   font-size: 0.93rem;
 }
-.site-foot .wrap { display: grid; gap: 1.5rem; }
+.site-foot .wrap { display: grid; gap: 1.5rem; } .site-foot a { color: var(--brand-contrast); text-decoration: underline; font-weight: 600; } .site-foot a.btn { text-decoration: none; } .platform-list a.btn { text-decoration: none; }
 .foot-cols {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr));

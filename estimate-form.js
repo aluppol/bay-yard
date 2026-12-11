@@ -5,6 +5,7 @@
   var PROBLEMS = {
     name: 'Add your name, so we know who to reply to.',
     email: 'Add an email address, so we can send the estimate.',
+    phone: 'Add a phone number, so we can reach you about the estimate.',
     city: 'Tell us the city, so we know whether it is in range.',
     service: 'Pick the closest option — "Not sure yet" is fine.',
     details: 'Describe what needs doing, even in one line.'
@@ -30,11 +31,11 @@
         ? 'That photo is over 10 MB and would be rejected. Send a smaller one, or email it instead.'
         : '';
     }
-    if (!field.required) return '';
-    if (!field.value.trim()) return PROBLEMS[field.name];
-    if (field.type === 'email' && !field.checkValidity()) {
+    if (field.type === 'email' && field.value.trim() && !field.checkValidity()) {
       return 'That address is missing an @ or a domain name.';
     }
+    if (!field.required) return '';
+    if (!field.value.trim()) return PROBLEMS[field.name] || 'This field is needed.';
     return '';
   }
 
@@ -90,6 +91,6 @@
     form.addEventListener('submit', handleSubmit);
   }
 
-  var estimateForm = document.querySelector('[data-estimate-form]');
-  if (estimateForm) startForm(estimateForm);
+  var estimateForms = document.querySelectorAll('[data-estimate-form]');
+  Array.prototype.forEach.call(estimateForms, startForm);
 }());
